@@ -1,0 +1,31 @@
+{
+  "features": [
+    {
+      "name": "sepal length (cm)",
+      "dtype": "float",
+      "description": ""
+    },
+    {
+      "name": "sepal width (cm)",
+      "dtype": "float",
+      "description": ""
+    },
+    {
+      "name": "petal length (cm)",
+      "dtype": "float",
+      "description": ""
+    },
+    {
+      "name": "petal width (cm)",
+      "dtype": "float",
+      "description": ""
+    }
+  ],
+  "target": {
+    "names": [
+      "setosa",
+      "versicolor",
+      "virginica"
+    ]
+  }
+}
